@@ -16,17 +16,20 @@ Blending **design, code, and storytelling** to build interactive experiences, da
 # Featured Projects
 ### Text Escape Room Game  
 A modular, object‑oriented Python game with rooms, puzzles, and interactive logic.  
-**Tech:** Python, OOP, game design  
+**Tech:** Python, OOP, game design 
+link:https://github.com/srrookstool/Escape-Castle
 
 ### Text Mini Games (5 Mini‑Games)  
 A fully text‑based interactive experience featuring five unique mini‑games, each with its own logic, puzzles, and narrative flow.  
 Built with modular, object‑oriented architecture for easy expansion.  
 **Tech:** Python, OOP, game design, UX writing  
+link:https://github.com/hannahd049/THE-MINI-GAMES
 
 ### Music Tinder App  
 A click-based music discovery app where users match with songs based on mood and interaction patterns.  
 I designed the full visual system and built the core user‑interaction logic.  
 **Tech:** Python, API development, UI/UX design, interaction design  
+link:https://github.com/hannahd049/SE-Music-App-2025-CS4500
 
 ### Design & Branding Projects  
 A collection of posters, branding systems, and visual experiments created in Adobe tools.  
