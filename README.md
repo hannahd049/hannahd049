@@ -8,7 +8,7 @@ Blending **design, code, and storytelling** to build interactive experiences, da
 ## What I Work With
 - **Languages:** Python, HTML/CSS C++, C, C#
 - **Libraries & Tools:** pandas, NumPy, scikit‑learn, matplotlib  
-- **Design:** Adobe Illustrator, Photoshop, InDesign, Animate  
+- **Design:** Adobe Illustrator, Photoshop, InDesign, After Effects, Animate  
 - **Specialties:** text‑based games, data analysis, clustering, UI/UX thinking, visual advertisement.
 
 ---
